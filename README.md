@@ -6,11 +6,11 @@ SOC Analyst-Security Operations Center Analyst.
 
 ## Main responsibilities 
 
- •  Monitor security alerts 24/7 using monitoring systems
- •  Investigate suspicious activity and determine if it’s a real threat
- •  Respond to incidents quickly to contain attacks 
- •  Write reports on what happened and how to prevent it next time
- •  Work with other IT teams during a security breach
+ • *Monitor security alerts 24/7 using monitoring systems*
+ • *Investigate suspicious activity and determine if it’s a real threat*
+ • *Respond to incidents quickly to contain attacks*
+ • *Write reports on what happened and how to prevent it next time*
+ • *Work with other IT teams during a security breach*
 
 ## Skills Required
 
